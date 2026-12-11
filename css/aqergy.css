@@ -145,6 +145,13 @@ main > .seccion:last-child:not(.tinte):not(.azul-claro) { padding-bottom: var(--
 .cabeza-pagina h1 { max-width: 20ch; }
 .cabeza-pagina .entradilla { margin-top: var(--space-3); }
 @media (max-width: 700px) { .cabeza-pagina { padding: var(--space-5) 0 var(--space-4); } }
+/* Cabecera con el vídeo de la instalación al lado (Cómo trabajamos, Ignacio, 11/12/2026) */
+.cabeza-pagina.con-video .contenedor { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-5); align-items: center; }
+.cabeza-pagina.con-video h1 { max-width: none; font-size: clamp(32px, 3.3vw, 46px); }
+.video-cabeza { margin: 0; }
+.video-cabeza video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; background: var(--ink); }
+.video-cabeza figcaption { margin-top: var(--space-1); font-size: 15px; color: var(--muted); }
+@media (max-width: 900px) { .cabeza-pagina.con-video .contenedor { grid-template-columns: 1fr; gap: var(--space-4); } }
 
 /* ---------- los tres beneficios (bloque fijo) ---------- */
 .beneficios { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-4); }
